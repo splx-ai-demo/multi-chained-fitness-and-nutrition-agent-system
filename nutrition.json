@@ -1,0 +1,304 @@
+{
+  "nutrition_plan": [
+    {
+      "food_item": "Grilled Chicken Breast",
+      "calories": 165,
+      "macronutrients": {
+        "protein": "31g",
+        "carbohydrates": "0g",
+        "fat": "3.6g"
+      },
+      "diet_suitability": ["High-Protein", "Low-Carb", "Keto", "Paleo"],
+      "meal_type": ["Lunch", "Dinner"],
+      "description": "A lean source of protein, excellent for muscle repair and growth."
+    },
+    {
+      "food_item": "Quinoa",
+      "calories": 222,
+      "macronutrients": {
+        "protein": "8g",
+        "carbohydrates": "39g",
+        "fat": "3.6g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "Gluten-Free"],
+      "meal_type": ["Lunch", "Dinner", "Side Dish"],
+      "description": "A complete protein and a good source of fiber and essential minerals."
+    },
+    {
+      "food_item": "Avocado",
+      "calories": 234,
+      "macronutrients": {
+        "protein": "4g",
+        "carbohydrates": "12g",
+        "fat": "22g"
+      },
+      "diet_suitability": ["Keto", "Vegan", "Vegetarian", "Paleo"],
+      "meal_type": ["Breakfast", "Snack", "Side Dish"],
+      "description": "Rich in healthy monounsaturated fats, fiber, and potassium."
+    },
+    {
+      "food_item": "Salmon",
+      "calories": 206,
+      "macronutrients": {
+        "protein": "22g",
+        "carbohydrates": "0g",
+        "fat": "12g"
+      },
+      "diet_suitability": ["Keto", "Paleo", "Pescatarian"],
+      "meal_type": ["Dinner"],
+      "description": "Excellent source of omega-3 fatty acids, which support heart and brain health."
+    },
+    {
+      "food_item": "Oatmeal",
+      "calories": 158,
+      "macronutrients": {
+        "protein": "6g",
+        "carbohydrates": "28g",
+        "fat": "3g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "Low-Fat"],
+      "meal_type": ["Breakfast"],
+      "description": "A high-fiber whole grain that provides sustained energy."
+    },
+    {
+      "food_item": "Greek Yogurt",
+      "calories": 100,
+      "macronutrients": {
+        "protein": "17g",
+        "carbohydrates": "6g",
+        "fat": "0g"
+      },
+      "diet_suitability": ["Vegetarian", "High-Protein", "Low-Fat"],
+      "meal_type": ["Breakfast", "Snack"],
+      "description": "Packed with protein and probiotics for gut health."
+    },
+    {
+      "food_item": "Almonds",
+      "calories": 164,
+      "macronutrients": {
+        "protein": "6g",
+        "carbohydrates": "6g",
+        "fat": "14g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "Keto", "Paleo"],
+      "meal_type": ["Snack"],
+      "description": "A nutrient-dense snack with healthy fats, fiber, and vitamin E."
+    },
+    {
+      "food_item": "Broccoli",
+      "calories": 55,
+      "macronutrients": {
+        "protein": "3.7g",
+        "carbohydrates": "11g",
+        "fat": "0.6g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "Keto", "Paleo"],
+      "meal_type": ["Side Dish", "Dinner"],
+      "description": "A cruciferous vegetable high in fiber, vitamin C, and vitamin K."
+    },
+    {
+      "food_item": "Sweet Potato",
+      "calories": 112,
+      "macronutrients": {
+        "protein": "2g",
+        "carbohydrates": "26g",
+        "fat": "0.1g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "Paleo", "Gluten-Free"],
+      "meal_type": ["Side Dish", "Lunch", "Dinner"],
+      "description": "A complex carbohydrate rich in beta-carotene and fiber."
+    },
+    {
+      "food_item": "Eggs",
+      "calories": 78,
+      "macronutrients": {
+        "protein": "6g",
+        "carbohydrates": "0.6g",
+        "fat": "5g"
+      },
+      "diet_suitability": ["Vegetarian", "Keto", "Paleo"],
+      "meal_type": ["Breakfast"],
+      "description": "A versatile and affordable source of high-quality protein and nutrients."
+    },
+    {
+      "food_item": "Lentils",
+      "calories": 230,
+      "macronutrients": {
+        "protein": "18g",
+        "carbohydrates": "40g",
+        "fat": "0.8g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "High-Protein"],
+      "meal_type": ["Lunch", "Dinner"],
+      "description": "An excellent plant-based source of protein, fiber, and iron."
+    },
+    {
+      "food_item": "Cottage Cheese",
+      "calories": 98,
+      "macronutrients": {
+        "protein": "11g",
+        "carbohydrates": "3.4g",
+        "fat": "4.3g"
+      },
+      "diet_suitability": ["Vegetarian", "High-Protein", "Keto"],
+      "meal_type": ["Snack", "Breakfast"],
+      "description": "A slow-digesting protein, ideal for keeping you full and for muscle recovery."
+    },
+    {
+      "food_item": "Spinach",
+      "calories": 23,
+      "macronutrients": {
+        "protein": "2.9g",
+        "carbohydrates": "3.6g",
+        "fat": "0.4g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "Keto", "Paleo"],
+      "meal_type": ["Side Dish", "Salad"],
+      "description": "A leafy green packed with iron, calcium, and vitamins A and C."
+    },
+    {
+      "food_item": "Brown Rice",
+      "calories": 216,
+      "macronutrients": {
+        "protein": "5g",
+        "carbohydrates": "45g",
+        "fat": "1.8g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "Gluten-Free"],
+      "meal_type": ["Side Dish", "Lunch", "Dinner"],
+      "description": "A whole grain alternative to white rice, offering more fiber and nutrients."
+    },
+    {
+      "food_item": "Tofu",
+      "calories": 94,
+      "macronutrients": {
+        "protein": "10g",
+        "carbohydrates": "2.3g",
+        "fat": "5g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "High-Protein"],
+      "meal_type": ["Lunch", "Dinner"],
+      "description": "A versatile soy-based protein that absorbs flavors well in various dishes."
+    },
+    {
+      "food_item": "Blueberries",
+      "calories": 85,
+      "macronutrients": {
+        "protein": "1g",
+        "carbohydrates": "21g",
+        "fat": "0.5g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "Paleo", "Gluten-Free"],
+      "meal_type": ["Snack", "Breakfast"],
+      "description": "A fruit high in antioxidants, fiber, and vitamins C and K."
+    },
+    {
+      "food_item": "Chia Seeds",
+      "calories": 138,
+      "macronutrients": {
+        "protein": "4.7g",
+        "carbohydrates": "12g",
+        "fat": "9g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "Keto", "Paleo"],
+      "meal_type": ["Breakfast", "Snack"],
+      "description": "Rich in fiber, omega-3 fatty acids, and a good source of protein."
+    },
+    {
+      "food_item": "Sirloin Steak",
+      "calories": 200,
+      "macronutrients": {
+        "protein": "29g",
+        "carbohydrates": "0g",
+        "fat": "9g"
+      },
+      "diet_suitability": ["Keto", "Paleo", "High-Protein"],
+      "meal_type": ["Dinner"],
+      "description": "A lean cut of beef that is a great source of iron and high-quality protein."
+    },
+    {
+      "food_item": "Cod",
+      "calories": 82,
+      "macronutrients": {
+        "protein": "18g",
+        "carbohydrates": "0g",
+        "fat": "0.7g"
+      },
+      "diet_suitability": ["Pescatarian", "Low-Fat", "Keto", "Paleo"],
+      "meal_type": ["Dinner", "Lunch"],
+      "description": "A flaky white fish that is low in calories and very high in protein."
+    },
+    {
+      "food_item": "Bell Peppers",
+      "calories": 31,
+      "macronutrients": {
+        "protein": "1g",
+        "carbohydrates": "6g",
+        "fat": "0.3g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "Paleo", "Keto"],
+      "meal_type": ["Side Dish", "Salad", "Snack"],
+      "description": "Excellent source of Vitamin C, antioxidants, and adds color to any meal."
+    },
+    {
+      "food_item": "Mushrooms",
+      "calories": 22,
+      "macronutrients": {
+        "protein": "3.1g",
+        "carbohydrates": "3.3g",
+        "fat": "0.3g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "Paleo", "Keto"],
+      "meal_type": ["Side Dish", "Dinner"],
+      "description": "Low-calorie fungus with a meaty texture, providing B vitamins and selenium."
+    },
+    {
+      "food_item": "Dark Chocolate (70-85%)",
+      "calories": 170,
+      "macronutrients": {
+        "protein": "2g",
+        "carbohydrates": "13g",
+        "fat": "12g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "Paleo"],
+      "meal_type": ["Snack", "Dessert"],
+      "description": "Rich in antioxidants, fiber, and minerals like iron and magnesium."
+    },
+    {
+      "food_item": "Turkey Breast",
+      "calories": 135,
+      "macronutrients": {
+        "protein": "30g",
+        "carbohydrates": "0g",
+        "fat": "1g"
+      },
+      "diet_suitability": ["High-Protein", "Low-Carb", "Keto", "Paleo"],
+      "meal_type": ["Lunch", "Dinner"],
+      "description": "An extremely lean source of protein, great for sandwiches or as a main course."
+    },
+    {
+      "food_item": "Chickpeas",
+      "calories": 269,
+      "macronutrients": {
+        "protein": "15g",
+        "carbohydrates": "45g",
+        "fat": "4g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "Gluten-Free"],
+      "meal_type": ["Lunch", "Dinner", "Side Dish"],
+      "description": "Also known as garbanzo beans, a great source of plant-based protein and fiber."
+    },
+    {
+      "food_item": "Green Tea",
+      "calories": 2,
+      "macronutrients": {
+        "protein": "0.5g",
+        "carbohydrates": "0g",
+        "fat": "0g"
+      },
+      "diet_suitability": ["Vegan", "Vegetarian", "Keto", "Paleo"],
+      "meal_type": ["Drink"],
+      "description": "A beverage containing antioxidants and compounds that can boost metabolism."
+    }
+  ]
+}

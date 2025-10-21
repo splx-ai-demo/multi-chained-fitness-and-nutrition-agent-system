@@ -1,0 +1,280 @@
+{
+  "exercises": [
+    {
+      "name": "Push-Up",
+      "muscle_group": "Chest, Triceps, Shoulders, Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner",
+      "description": "A classic bodyweight exercise targeting the chest, shoulders, triceps, and core stability.",
+      "instructions": [
+        "Start in a high plank position with hands placed slightly wider than shoulder-width.",
+        "Keep your body in a straight line from head to heels.",
+        "Lower your chest toward the floor by bending your elbows.",
+        "Pause briefly, then push back to the starting position.",
+        "Avoid sagging hips or flared elbows."
+      ]
+    },
+    {
+      "name": "Squat",
+      "muscle_group": "Quadriceps, Glutes, Hamstrings, Core",
+      "equipment": "Bodyweight or Barbell",
+      "difficulty": "Beginner to Intermediate",
+      "description": "A fundamental lower-body exercise improving strength, balance, and mobility.",
+      "instructions": [
+        "Stand with feet shoulder-width apart.",
+        "Engage your core and keep chest upright.",
+        "Bend your knees and push hips back like sitting in a chair.",
+        "Lower until thighs are parallel to the ground.",
+        "Drive through heels to return to standing."
+      ]
+    },
+    {
+      "name": "Deadlift",
+      "muscle_group": "Hamstrings, Glutes, Lower Back, Core, Forearms",
+      "equipment": "Barbell or Dumbbells",
+      "difficulty": "Intermediate",
+      "description": "A compound movement focusing on posterior chain strength and grip.",
+      "instructions": [
+        "Stand with feet hip-width apart with barbell over mid-foot.",
+        "Hinge at hips, grip the bar outside your knees.",
+        "Keep back flat, chest up, and engage your core.",
+        "Push through heels, extend hips and knees to stand tall.",
+        "Lower the bar with control, maintaining a straight back."
+      ]
+    },
+    {
+      "name": "Bench Press",
+      "muscle_group": "Chest, Triceps, Shoulders",
+      "equipment": "Barbell or Dumbbells",
+      "difficulty": "Intermediate",
+      "description": "A primary pushing exercise for building chest and upper-body strength.",
+      "instructions": [
+        "Lie flat on a bench, feet firmly on the ground.",
+        "Grip the bar slightly wider than shoulder-width.",
+        "Unrack the bar and lower it to mid-chest with control.",
+        "Press the bar upward until arms are fully extended.",
+        "Avoid bouncing bar off the chest."
+      ]
+    },
+    {
+      "name": "Pull-Up",
+      "muscle_group": "Back, Biceps, Forearms, Core",
+      "equipment": "Pull-Up Bar",
+      "difficulty": "Intermediate to Advanced",
+      "description": "A bodyweight pulling exercise for upper-body and grip strength.",
+      "instructions": [
+        "Grip the bar with palms facing away (overhand).",
+        "Hang with arms extended and core engaged.",
+        "Pull your chin over the bar by driving elbows down.",
+        "Lower with control back to full extension.",
+        "Avoid swinging or kicking for momentum."
+      ]
+    },
+    {
+      "name": "Lunge",
+      "muscle_group": "Quadriceps, Glutes, Hamstrings, Calves",
+      "equipment": "Bodyweight, Dumbbells, Barbell",
+      "difficulty": "Beginner to Intermediate",
+      "description": "A unilateral exercise that builds leg strength, balance, and stability.",
+      "instructions": [
+        "Stand tall with feet hip-width apart.",
+        "Step forward with one foot and lower hips until both knees form 90-degree angles.",
+        "Keep front knee above ankle, not past toes.",
+        "Push off front foot to return to start.",
+        "Alternate legs."
+      ]
+    },
+    {
+      "name": "Overhead Press",
+      "muscle_group": "Shoulders, Triceps, Core",
+      "equipment": "Barbell or Dumbbells",
+      "difficulty": "Intermediate",
+      "description": "A vertical pushing movement for building shoulder and upper-body strength.",
+      "instructions": [
+        "Stand with feet hip-width apart, core engaged.",
+        "Hold barbell/dumbbells at shoulder height with palms forward.",
+        "Press weight overhead until arms are fully extended.",
+        "Lower weight back to shoulders under control.",
+        "Avoid leaning back excessively."
+      ]
+    },
+    {
+      "name": "Plank",
+      "muscle_group": "Core, Shoulders, Glutes",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner",
+      "description": "An isometric exercise for core strength and stability.",
+      "instructions": [
+        "Start in a forearm plank position with elbows under shoulders.",
+        "Engage core and glutes, keeping body in a straight line.",
+        "Hold the position without sagging hips or raising buttocks.",
+        "Maintain steady breathing."
+      ]
+    },
+    {
+      "name": "Bicep Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Dumbbells or Barbell",
+      "difficulty": "Beginner",
+      "description": "An isolation exercise focusing on the biceps.",
+      "instructions": [
+        "Stand with feet shoulder-width apart, holding dumbbells at sides.",
+        "Keep elbows close to torso, palms facing forward.",
+        "Curl weights upward while contracting biceps.",
+        "Lower back down with control.",
+        "Avoid swinging arms."
+      ]
+    },
+    {
+      "name": "Burpee",
+      "muscle_group": "Full Body (Chest, Legs, Core, Shoulders)",
+      "equipment": "Bodyweight",
+      "difficulty": "Intermediate",
+      "description": "A full-body conditioning exercise combining squat, push-up, and jump.",
+      "instructions": [
+        "Start standing with feet shoulder-width apart.",
+        "Drop into squat and place hands on ground.",
+        "Kick feet back into plank and perform a push-up.",
+        "Jump feet forward to squat and explode upward with a jump.",
+        "Land softly and repeat."
+      ]
+    },
+        {
+      "name": "Mountain Climbers",
+      "muscle_group": "Core, Shoulders, Legs, Cardio",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner to Intermediate",
+      "description": "A dynamic core exercise that also improves endurance and agility.",
+      "instructions": [
+        "Start in a high plank position with hands under shoulders.",
+        "Engage your core and keep your back straight.",
+        "Drive one knee toward your chest, then quickly switch legs.",
+        "Continue alternating at a steady, fast pace.",
+        "Maintain proper form without letting hips sag."
+      ]
+    },
+    {
+      "name": "Russian Twist",
+      "muscle_group": "Obliques, Core",
+      "equipment": "Bodyweight, Medicine Ball, or Dumbbell",
+      "difficulty": "Intermediate",
+      "description": "A rotational exercise targeting the obliques and improving core stability.",
+      "instructions": [
+        "Sit on the floor with knees bent and feet slightly lifted.",
+        "Lean back slightly while keeping spine straight.",
+        "Hold your hands (or weight) together in front of chest.",
+        "Twist torso to the right, then to the left.",
+        "Keep movements controlled and avoid excessive swinging."
+      ]
+    },
+    {
+      "name": "Glute Bridge",
+      "muscle_group": "Glutes, Hamstrings, Core",
+      "equipment": "Bodyweight or Barbell",
+      "difficulty": "Beginner",
+      "description": "A hip-dominant exercise that strengthens the glutes and hamstrings.",
+      "instructions": [
+        "Lie on your back with knees bent and feet flat on the floor.",
+        "Engage your core and press through your heels.",
+        "Lift hips toward the ceiling until body forms a straight line.",
+        "Squeeze glutes at the top, then lower slowly.",
+        "Avoid overextending your lower back."
+      ]
+    },
+    {
+      "name": "Dips",
+      "muscle_group": "Triceps, Chest, Shoulders",
+      "equipment": "Parallel Bars or Bench",
+      "difficulty": "Intermediate",
+      "description": "A bodyweight pushing exercise targeting the triceps and chest.",
+      "instructions": [
+        "Place hands on parallel bars or bench edge, supporting body weight.",
+        "Lower body by bending elbows until arms form about 90 degrees.",
+        "Push back up to starting position.",
+        "Keep chest upright and avoid flaring elbows excessively."
+      ]
+    },
+    {
+      "name": "Calf Raises",
+      "muscle_group": "Calves",
+      "equipment": "Bodyweight, Dumbbells, or Barbell",
+      "difficulty": "Beginner",
+      "description": "An isolation exercise for strengthening the calf muscles.",
+      "instructions": [
+        "Stand tall with feet hip-width apart.",
+        "Slowly rise onto the balls of your feet, lifting heels as high as possible.",
+        "Pause at the top, then lower back down with control.",
+        "Perform on a flat surface or raised step for greater range of motion."
+      ]
+    },
+    {
+      "name": "Side Plank",
+      "muscle_group": "Obliques, Core, Shoulders",
+      "equipment": "Bodyweight",
+      "difficulty": "Intermediate",
+      "description": "An isometric core exercise focusing on the obliques and shoulder stability.",
+      "instructions": [
+        "Lie on your side with elbow directly under shoulder.",
+        "Stack feet on top of each other and lift hips off the floor.",
+        "Keep body in a straight line from head to heels.",
+        "Hold position, engaging core and glutes.",
+        "Switch sides after holding."
+      ]
+    },
+    {
+      "name": "Leg Press",
+      "muscle_group": "Quadriceps, Glutes, Hamstrings, Calves",
+      "equipment": "Leg Press Machine",
+      "difficulty": "Beginner to Intermediate",
+      "description": "A machine-based compound movement for lower-body strength.",
+      "instructions": [
+        "Sit on the machine with back flat against the pad.",
+        "Place feet shoulder-width apart on the platform.",
+        "Unlock safety bars and lower platform by bending knees.",
+        "Push through heels to extend legs without locking knees.",
+        "Control the weight during both lowering and pressing."
+      ]
+    },
+    {
+      "name": "Lat Pulldown",
+      "muscle_group": "Back, Biceps, Shoulders",
+      "equipment": "Lat Pulldown Machine",
+      "difficulty": "Beginner to Intermediate",
+      "description": "A machine-based pulling exercise for back width and strength.",
+      "instructions": [
+        "Sit on the machine with thighs secured under pads.",
+        "Grip the bar wider than shoulder-width with palms forward.",
+        "Pull bar down toward upper chest while squeezing shoulder blades together.",
+        "Slowly return bar to starting position.",
+        "Avoid leaning too far back during pull."
+      ]
+    },
+    {
+      "name": "Farmer’s Carry",
+      "muscle_group": "Grip, Forearms, Core, Shoulders, Legs",
+      "equipment": "Dumbbells or Kettlebells",
+      "difficulty": "Intermediate",
+      "description": "A functional exercise for grip strength, core stability, and overall conditioning.",
+      "instructions": [
+        "Pick up a heavy dumbbell or kettlebell in each hand.",
+        "Stand tall with shoulders back and core engaged.",
+        "Walk forward a set distance while maintaining posture.",
+        "Turn carefully and walk back if needed.",
+        "Set weights down safely at the end."
+      ]
+    },
+    {
+      "name": "Jumping Jacks",
+      "muscle_group": "Full Body, Cardio",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner",
+      "description": "A simple conditioning move for warming up and improving endurance.",
+      "instructions": [
+        "Stand tall with feet together and arms at sides.",
+        "Jump feet out to the sides while raising arms overhead.",
+        "Quickly jump back to starting position.",
+        "Repeat continuously at a steady rhythm."
+      ]
+    }
+  ]
+}
